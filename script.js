@@ -83,21 +83,21 @@
   const scenes = [
     {
       src: "assets/scene-1-finding.jpg",
-      alt: "Act I — Finding the Tram: Three robots discover a weathered teal tram with shattered windows in a cracked city square.",
-      title: "Act I — Finding the Tram",
-      desc: "In a quiet city square under overcast skies, the Sweeper, Maintenance Unit, and Concierge find a broken tram instead of fighting over scraps."
+      alt: "Scene 1, Finding the Tram. Three robots discover a weathered teal tram with broken windows in a cracked city square.",
+      title: "Scene 1, Finding the Tram",
+      desc: "In a quiet city square under cloudy skies, the Sweeper, Maintenance Unit, and Concierge find a broken tram instead of fighting over scraps."
     },
     {
       src: "assets/scene-2-repairing.jpg",
-      alt: "Act II — Repairing Together: The kettle robot brings a seedling, the toolbox robot tightens a tram wheel, and the lamp robot fits a glass window.",
-      title: "Act II — Repairing Together",
-      desc: "All three robots work side by side on the same tram—carrying a seedling, tightening an attached steel wheel, and fitting new greenhouse glass."
+      alt: "Scene 2, Repairing Together. The kettle robot brings a seedling, the toolbox robot tightens a tram wheel, and the lamp robot fits a glass window.",
+      title: "Scene 2, Repairing Together",
+      desc: "All three robots work side by side on the same tram. They carry a seedling, tighten an attached steel wheel, and fit new greenhouse glass."
     },
     {
       src: "assets/scene-3-home.jpg",
-      alt: "Act III — A Shared Home: The restored teal tram greenhouse glows warmly at dusk as the three robots tend a shared planter.",
-      title: "Act III — A Shared Home",
-      desc: "With continuous glass and warm amber light at the doorway, the tram becomes a shared greenhouse home."
+      alt: "Scene 3, A Shared Home. The restored teal tram greenhouse glows warmly at dusk as the three robots tend a shared planter.",
+      title: "Scene 3, A Shared Home",
+      desc: "With whole glass panels and warm amber light at the doorway, the tram becomes a shared greenhouse home."
     }
   ];
 
@@ -214,7 +214,7 @@
     if (!item) return;
     appendChat("VISITOR", item.q, true, false);
     appendChat(
-      item.boundary ? "THE CHRONICLER (AI · BOUNDARY RESPONSE)" : "THE CHRONICLER (AI ARCHIVIST)",
+      item.boundary ? "THE CHRONICLER, AI BOUNDARY REPLY" : "THE CHRONICLER, AI ARCHIVIST",
       item.a,
       false,
       item.boundary
@@ -253,15 +253,15 @@
     if (bestIdx >= 0) {
       const match = faqs[bestIdx];
       appendChat(
-        match.boundary ? "THE CHRONICLER (AI · BOUNDARY RESPONSE)" : "THE CHRONICLER (AI ARCHIVIST)",
+        match.boundary ? "THE CHRONICLER, AI BOUNDARY REPLY" : "THE CHRONICLER, AI ARCHIVIST",
         match.a,
         false,
         match.boundary
       );
     } else {
       appendChat(
-        "THE CHRONICLER (AI ARCHIVIST)",
-        "I am a static archive unit built from the Assignment 7 records, so I only hold answers about the world, the three robots, how Afterlight uses AI, and where to follow (@AfterlightTale). For anything beyond these records, please reach the human creator directly.",
+        "THE CHRONICLER, AI ARCHIVIST",
+        "I am a static archive unit built from the Assignment 7 records, so I only hold answers about the world, the three robots, how Afterlight uses AI, and where to follow @AfterlightTale. For anything beyond these records, please reach the human creator directly.",
         false,
         true
       );
@@ -287,7 +287,7 @@
     launchBtn.addEventListener("click", () => {
       const iframe = document.createElement("iframe");
       iframe.src = "https://overtimepog.github.io/afterlight-game/";
-      iframe.title = "Afterlight — Interactive Browser Game";
+      iframe.title = "Afterlight, Interactive Browser Game";
       iframe.allow = "autoplay; fullscreen";
       iframe.loading = "lazy";
       gameStage.innerHTML = "";
